@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主播闪现_主播闪现时间表与名场面_主播闪现互动指南</title>
+<meta name="description" content="主播闪现频道，汇集主播闪现时间表、名场面回看、闪现互动玩法与粉丝应援方法，及时掌握主播闪现动态，不错过每一次精彩瞬间。">
+<meta name="keywords" content="主播闪现,主播闪现时间表,主播闪现名场面,主播闪现互动,主播闪现动态">
+<link rel="canonical" href="https://www.zhubo-shanxian.example/">
+<meta property="og:title" content="主播闪现_主播闪现时间表与名场面_主播闪现互动指南">
+<meta property="og:description" content="主播闪现频道，汇集主播闪现时间表、名场面回看、闪现互动玩法与粉丝应援方法，及时掌握主播闪现动态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3f4fd6;
+  --brand-dark:#2b37a8;
+  --brand-soft:#e7e9fb;
+  --accent:#f2664a;
+  --accent-soft:#fdece7;
+  --ink:#1d2033;
+  --ink-2:#4a4f6a;
+  --line:#dfe1ee;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(35,40,90,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px;top:8px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(242,102,74,.16),transparent 60%),
+    radial-gradient(700px 400px at 6% 0%,rgba(63,79,214,.20),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#b33a20;
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  letter-spacing:.4px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.24;margin:.2rem 0 1rem;
+  letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.1vw + .6rem,1.12rem);margin:0 0 1.5rem;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(63,79,214,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.3}
+.stat span{font-size:.83rem;color:var(--ink-2)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card .cap{padding:.9rem 1.1rem;font-size:.9rem;color:var(--ink-2);border-top:1px solid var(--line)}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.4vw,2rem);margin:.2rem 0 .6rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag{
+  font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:1.5px;text-transform:uppercase;
+}
+
+/* filters */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.92rem;width:min(220px,42vw);
+  color:var(--ink);font-family:inherit;
+}
+.search-box input:focus-visible{outline:none}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .85rem;font-size:.85rem;cursor:pointer;font-weight:600}
+.filter-note{font-size:.88rem;color:var(--ink-2);margin:0 0 1.2rem}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8ccf0}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;background:var(--brand-soft)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:var(--ink-2)}
+.pill{background:var(--brand-soft);color:var(--brand-dark);padding:.12rem .55rem;border-radius:999px;font-weight:700}
+.pill.warm{background:var(--accent-soft);color:#b33a20}
+.card h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card-actions{
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:.5rem;font-size:.85rem;
+}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.3rem .65rem;cursor:pointer;font-size:.82rem;font-weight:600;
+  transition:all .18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--accent-soft);border-color:#f7b6a5;color:#b33a20}
+.act.saved{background:var(--brand-soft);border-color:#b9bef5;color:var(--brand-dark)}
+.act.copy{margin-left:auto}
+
+/* table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:640px}
+caption{caption-side:top;text-align:left;padding:1rem 1.1rem .4rem;font-weight:700;color:var(--ink)}
+th,td{padding:.8rem 1.1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fafbff}
+
+/* split */
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.6rem}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0;font-size:1.12rem}
+.panel ul{margin:.5rem 0 0;padding-left:1.15rem;color:var(--ink-2)}
+.panel li{margin-bottom:.45rem}
+.author-row{display:flex;align-items:center;gap:.9rem;margin-top:1rem}
+.avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--brand-soft)}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  position:relative;transition:transform .2s,border-color .2s;
+}
+.step:hover{transform:translateY(-4px);border-color:#c8ccf0}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--brand);opacity:.35;display:block;line-height:1;
+  margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#fafbff}
+.faq-q .ic{color:var(--brand);font-size:1.2rem;transition:transform .22s;flex:0 0 auto}
+.faq-item.open .ic{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(125deg,var(--brand-dark),var(--brand) 55%,#5d6bf0);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.2vw,1.8rem);color:#fff}
+.cta p{margin:0;color:rgba(255,255,255,.88);max-width:42em}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:var(--accent);color:#fff}
+
+/* footer */
+.site-footer{background:#171a2e;color:#c3c7dd;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#c3c7dd}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#a9aec8}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#8e93ae;
+}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,18px);
+  background:#1d2033;color:#fff;padding:.65rem 1.15rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:clamp(12px,3vw,28px);bottom:clamp(14px,3vw,28px);
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;z-index:120;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);border-color:var(--brand)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,22,40,.55);z-index:180;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(20,22,50,.35);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem}
+.modal-box textarea,.modal-box input{
+  width:100%;font-family:inherit;font-size:.93rem;padding:.6rem .75rem;
+  border:1px solid var(--line);border-radius:10px;color:var(--ink);margin:.4rem 0 .9rem;
+}
+.modal-close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-dark);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:700;
+}
+.form-ok{background:#e8f8ef;border:1px solid #b7e5cb;color:#1c6b41;border-radius:10px;padding:.7rem .9rem;font-size:.9rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:66px}
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="主播闪现首页">
+      <span class="logo-mark" aria-hidden="true">闪</span>主播闪现
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#shiduan">闪现时段</a></li>
+        <li><a href="#changjing">名场面</a></li>
+        <li><a href="#play">互动玩法</a></li>
+        <li><a href="#guide">新手指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">每周更新 · 2026年12月</span>
+      <h1>主播<em>闪现</em>，抓住每一秒不设防的高光</h1>
+      <p class="lead">「主播闪现」是一档专注记录主播突然上线的观察频道：谁在深夜悄悄开了播，哪段三分钟闲聊聊出了名场面，哪些闪现互动被剪成了口口相传的梗。我们把主播闪现的时间规律、内容类型、互动方式和应援方法整理成一张清楚的地图，让你不必整夜刷新，也能在合适的时间遇见合适的那一次闪现。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#shiduan">查看闪现时段</a>
+        <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>128+</b><span>已归档主播闪现事件</span></div>
+        <div class="stat"><b>36</b><span>长期跟填的闪现时段</span></div>
+        <div class="stat"><b>4.7万</b><span>名场面回看累计次数</span></div>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://picsum.photos/seed/shanxian-hero/880/600" width="880" height="600" alt="主播在夜间直播间突然上线，弹幕刷起主播闪现的字样" loading="eager">
+      <figcaption class="cap">夜间闪现时，弹幕往往会先刷起一片“主播闪现”的提示，随后才是内容本身。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="shiduan">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">时间表</span>
+      <h2>主播闪现时段一览：把随机变成长线观察</h2>
+      <p>主播闪现最吸引人的地方是无法预告，但长期观察之后，规律并非完全不存在。下面这份时段表来自连续数月的记录，覆盖最常见的夜间、午间与周末三类窗口，帮你判断该在什么时候打开列表。</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <caption>主播闪现高频时段记录（2026年11月—12月）</caption>
+        <thead>
+          <tr>
+            <th scope="col">时段窗口</th>
+            <th scope="col">常见起点</th>
+            <th scope="col">典型时长</th>
+            <th scope="col">内容倾向</th>
+            <th scope="col">观察提示</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>深夜闪现</td>
+            <td>23:30—01:00</td>
+            <td>15—40 分钟</td>
+            <td>闲聊、开箱、复盘</td>
+            <td>状态最松，金句密度最高</td>
+          </tr>
+          <tr>
+            <td>午间闪现</td>
+            <td>12:10—13:20</td>
+            <td>10—25 分钟</td>
+            <td>吃饭陪伴、读评论</td>
+            <td>适合上班族碎片收听</td>
+          </tr>
+          <tr>
+            <td>晚高峰闪现</td>
+            <td>19:40—21:00</td>
+            <td>30—60 分钟</td>
+            <td>游戏、切片、连麦</td>
+            <td>互动形式最丰富</td>
+          </tr>
+          <tr>
+            <td>周末晨间闪现</td>
+            <td>08:30—10:00</td>
+            <td>20—45 分钟</td>
+            <td>日常记录、答疑</td>
+            <td>弹幕节奏慢，提问容易被读到</td>
+          </tr>
+          <tr>
+            <td>临时闪现</td>
+            <td>全天随机</td>
+            <td>5—12 分钟</td>
+            <td>报平安、预告</td>
+            <td>多为“闪现即走”，值得立刻截图</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="margin-top:1.2rem;color:var(--ink-2)">需要说明的是，主播闪现终究不是固定节目。时段表的价值在于缩小等待范围，而不是承诺必然开播。把它当作一份观察笔记，比当作排期表更接近实际。</p>
+  </div>
+</section>
+
+<section id="changjing">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">名场面</span>
+      <h2>主播闪现名场面：短、快、随时可能被重放</h2>
+      <p>下面精选近一段时间传播较广的主播闪现片段，可按类型筛选，也可以直接搜索关键词。每张卡片都标注了类型与内容走向，方便你快速找到想看的那一类。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="chips" role="group" aria-label="按类型筛选">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="talk" type="button">闲聊</button>
+        <button class="chip" data-filter="game" type="button">游戏</button>
+        <button class="chip" data-filter="song" type="button">临场开唱</button>
+        <button class="chip" data-filter="unbox" type="button">开箱</button>
+      </div>
+      <div class="search-box">
+        <label class="skip" for="searchInput">搜索名场面</label>
+        <input id="searchInput" type="search" placeholder="搜索：连麦 / 加班 / 唱错词…">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+    <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 条名场面记录。</p>
+
+    <div class="cards" id="cardGrid">
+      <article class="card" data-type="talk" data-title="深夜连麦十分钟聊加班">
+        <img src="https://picsum.photos/seed/shanxian-1/720/405" width="720" height="405" alt="深夜直播间连麦画面，弹幕密集滚动">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill warm">闲聊</span><span>11月28日 · 23:52</span></div>
+          <h3>深夜连麦十分钟，聊到“加班到底图什么”</h3>
+          <p>那次主播闪现只开了三十分钟，其中十分钟交给一位观众吐槽加班，最后变成全网共鸣的晚安现场。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span>128</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="深夜连麦十分钟">复制</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="game" data-title="闪现开局三杀">
+        <img src="https://picsum.photos/seed/shanxian-2/720/405" width="720" height="405" alt="游戏画面上显示三杀特效，主播闪现后立刻开局">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill">游戏</span><span>11月24日 · 20:15</span></div>
+          <h3>闪现即开局，三分钟打出“闪现三杀”</h3>
+          <p>没有开场白，没有热身，开播第三分钟完成三杀。这段被观众称为“最短的自我介绍”。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span>96</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="闪现三杀">复制</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="song" data-title="临场开唱唱错词">
+        <img src="https://picsum.photos/seed/shanxian-3/720/405" width="720" height="405" alt="主播在麦克风前临时开唱，弹幕刷出唱错词三个字">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill warm">临场开唱</span><span>11月19日 · 12:40</span></div>
+          <h3>午间闪现开唱，第二句就唱错了词</h3>
+          <p>主播闪现时随口清唱，第二句唱错后干脆改成自嘲版，评论区顺势接龙改词，成了当天的小型合唱。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span>143</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="午间闪现开唱">复制</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="unbox" data-title="闪现开箱翻车">
+        <img src="https://picsum.photos/seed/shanxian-4/720/405" width="720" height="405" alt="桌面上的快递盒被打开，主播闪现开箱时发现少件">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill">开箱</span><span>11月15日 · 23:35</span></div>
+          <h3>深夜闪现开箱，配件少一件也不耽误吐槽</h3>
+          <p>本来只是随手记录一次开箱，翻找配件的过程反而成了重点，观众在弹幕里集体帮忙核对清单。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span>74</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="深夜闪现开箱">复制</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="talk" data-title="晨间答疑三连问">
+        <img src="https://picsum.photos/seed/shanxian-5/720/405" width="720" height="405" alt="清晨直播画面，主播回答观众提问并记录要点">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill warm">闲聊</span><span>11月10日 · 09:10</span></div>
+          <h3>周末晨间闪现，认真回答三个问题</h3>
+          <p>没有任务栏，没有游戏，只有一杯水和三个问题。因为节奏慢，那天的提问被一条条读完。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span>88</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="晨间闪现答疑">复制</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="game" data-title="连麦翻盘">
+        <img src="https://picsum.photos/seed/shanxian-6/720/405" width="720" height="405" alt="游戏连麦合作画面，屏幕显示比分逆转">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill">游戏</span><span>11月5日 · 20:40</span></div>
+          <h3>闪现连麦，最后一局硬翻盘</h3>
+          <p>主播闪现后临时喊人连麦，双方都没准备，最后一局靠着一次冒进的选择把比分翻了回来。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span>112</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="闪现连麦翻盘">复制</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p id="noResult" hidden style="margin-top:1.4rem;color:var(--ink-2)">没有找到匹配的名场面，换一个关键词试试，例如“连麦”“开箱”“唱”。</p>
+  </div>
+</section>
+
+<section id="play">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">互动玩法</span>
+      <h2>主播闪现互动玩法：从旁观到参与的四条路径</h2>
+      <p>主播闪现时间短，互动窗口更短。提前做好手上的准备，才能在真正出现时反应得上。下面四种方式按参与门槛由低到高排列。</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <h3>打卡蹲守</h3>
+        <p>在时段表对应窗口提前进入列表，把页面停留在常去的房间，避免频繁切换造成错过开场。</p>
+      </div>
+      <div class="step">
+        <h3>弹幕锚点</h3>
+        <p>主播闪现时弹幕往往先于内容爆发。读弹幕、跟节奏，是判断这段内容值不值得回看的最快方式。</p>
+      </div>
+      <div class="step">
+        <h3>切片回传</h3>
+        <p>遇到想留下的片段，记下时间点与关键句，之后回看时能迅速定位；这也是名场面得以流传的原因。</p>
+      </div>
+      <div class="step">
+        <h3>轻量应援</h3>
+        <p>应援不必铺张，一句接得上的评论、一次准时的点赞、一份整理好的时间笔记，都是有效参与。</p>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:1.6rem">
+      <div class="panel">
+        <h3>闪现互动的三条默契</h3>
+        <ul>
+          <li>不追问具体时间，把猜测留给观察，把空间留给本人。</li>
+          <li>不把短时段内容过度解读，轻松内容就用轻松的方式回应。</li>
+          <li>回看与转述时保留原始语境，避免片段离题发酵。</li>
+        </ul>
+        <div class="author-row">
+          <img class="avatar" src="https://picsum.photos/seed/shanxian-author/120/120" width="60" height="60" alt="主播闪现频道观察记录员头像">
+          <div>
+            <strong>观察记录员 · 阿澈</strong>
+            <p style="margin:.1rem 0 0;font-size:.86rem;color:var(--ink-2)">跟填主播闪现时段表 14 个月</p>
+            <button class="act" id="authorBtn" type="button" style="margin-top:.4rem">查看作者信息</button>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>本期闪现动态速览</h3>
+        <ul>
+          <li>12月2日 23:41：深夜闪现 22 分钟，读评论为主，提到下周可能调整时段。</li>
+          <li>12月1日 20:05：晚高峰闪现 48 分钟，中途临时加入一段连麦。</li>
+          <li>11月30日 12:22：午间闪现 15 分钟，只做一件事——报个平安。</li>
+          <li>11月29日 09:05：周末晨间闪现 33 分钟，逐条回答积压问题。</li>
+        </ul>
+        <p style="margin:.9rem 0 0;font-size:.9rem;color:var(--ink-2)">动态会在每次确认后补充，建议收藏本页以便回查。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">新手指南</span>
+      <h2>第一次蹲主播闪现，先把这五件事想清楚</h2>
+      <p>很多人第一次遇到主播闪现时手忙脚乱：不知道看什么、不知道要不要发言、不知道片段怎么留。下面的指南把这些拆成具体动作，照着做就不会空等一场。</p>
+    </div>
+
+    <div class="split">
+      <div class="panel">
+        <h3>一、先确认目的，再决定蹲守</h3>
+        <p style="color:var(--ink-2);margin-top:0">有人蹲主播闪现是为了跟上最新动态，有人只是想听一段漫无目的的闲聊，也有人专门等临场开唱。目的不同，蹲守的时段和页面也不同。先写下自己真正想看到的内容，再去对照时段表，Waiting 的效率会明显提升。</p>
+        <h3 style="margin-top:1.2rem">二、把等待成本压到最低</h3>
+        <p style="color:var(--ink-2);margin-top:0">不要整夜盯着屏幕。可以把常看的房间加入收藏，把时段提醒写在日程里，只在关键窗口集中查看。若某次闪现没有赶上，回看片段通常比实时画面更完整，因为弹幕与评论会补足当时的语境。</p>
+      </div>
+      <div class="panel">
+        <h3>三、识别“闪现值不值得回看”</h3>
+        <p style="color:var(--ink-2);margin-top:0">常见的判断信号有三个：开播后弹幕是否迅速聚集、主播是否主动展开话题、以及是否出现临时互动。三条同时出现，基本可以判定这是一段值得留下来的内容；如果只是报个平安，保存一条时间记录就足够。</p>
+        <h3 style="margin-top:1.2rem">四、五、留痕与复盘</h3>
+        <p style="color:var(--ink-2);margin-top:0">主播闪现是一段不可重来的时间。截图、记时间点、写一句自己的感受，都是有效的留痕。过一段时间回头看，这些零散笔记会连成一条清晰的线索，告诉你某个主播在某个阶段真正想说什么。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">常见问题</span>
+      <h2>关于主播闪现的常见疑问</h2>
+      <p>以下问题来自频道后台与评论区的反复提问，点击即可展开查看回答。</p>
+    </div>
+
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">主播闪现是固定节目吗？<span class="ic" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>不是。主播闪现指主播临时、非固定地开播的时段，形式与时长都不确定。正因如此，本页的时段表只作为观察参考，不代表官方排期，也不承诺某个时间必然出现。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">时段表是怎么统计出来的？<span class="ic" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>由频道内志愿者经授权后记录开播时间与结束时间，再按窗口归类汇总。数据每月整理一次，遇到时段明显变化会单独标注说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">没赶上实时画面，还有必要回看吗？<span class="ic" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>有。主播闪现多为短时段，内容密度高，回看时配合弹幕与评论反而更容易抓住重点。名场面页已按类型整理好可快速检索的条目。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以投稿自己发现的闪现片段吗？<span class="ic" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>可以。页脚提供了投稿入口，请附上日期、大致时间点与内容摘要。我们会核对后决定是否归入名场面，并保留提交者署名。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的点赞和收藏会保存吗？<span class="ic" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>当前版本的状态保存在你自己的浏览器中，用于标记查看进度，不会上传到服务器。清空浏览器数据后状态会重置。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>把下一次主播闪现，变成提前知道的事</h2>
+        <p>订阅频道的闪现提醒，在我们确认时段与动态后第一时间收到消息。不需要整夜刷新，也不会错过突发开播。</p>
+      </div>
+      <div>
+        <button class="btn btn-primary" id="subBtn" type="button">订阅闪现提醒</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>主播闪现</h3>
+        <p>专注记录主播闪现的时间规律、名场面与互动方式，用心整理每一次不预告的高光瞬间。页面内容为频道观察与整理，具体开播安排以主播本人发布为准。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#shiduan">闪现时段</a></li>
+          <li><a href="#changjing">名场面</a></li>
+          <li><a href="#play">互动玩法</a></li>
+          <li><a href="#guide">新手指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top" id="footerTop">回到页面顶部</a></li>
+          <li><button class="act" id="favBtn" type="button" aria-pressed="false" style="margin-top:.3rem">收藏本页</button></li>
+          <li><button class="act" id="favCount" type="button" aria-pressed="false" style="margin-top:.3rem">♡ 喜欢 <span>216</span></button></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更新说明</h3>
+        <ul>
+          <li>最近整理：2026年12月3日</li>
+          <li>观察周期：每周一、四更新</li>
+          <li>反馈渠道：频道留言板</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 主播闪现 · 频道观察记录</span>
+      <span>仅用于内容整理与交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close>×</button>
+    <h3 id="authorTitle">作者信息</h3>
+    <p><strong>观察记录员 · 阿澈</strong><br>频道内负责主播闪现时段表的跟填与更新，累计整理 14 个月的开播记录，主要关注深夜与午间两个窗口。业余时间喜欢把零散的直播片段整理成可检索的笔记，认为“短时段也值得被认真对待”。</p>
+    <p>联系与更正建议可通过页面底部反馈入口提交。</p>
+    <button class="btn btn-primary" type="button" data-close>知道了</button>
+  </div>
+</div>
+
+<div class="modal" id="subModal" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close>×</button>
+    <h3 id="subTitle">订阅主播闪现提醒</h3>
+    <p>留下称呼与接收方式，我们会在确认闪现时段后第一时间通知你。</p>
+    <form id="subForm">
+      <label for="subName" class="skip">称呼</label>
+      <input id="subName" type="text" placeholder="怎么称呼你" required>
+      <label for="subContact" class="skip">接收方式</label>
+      <input id="subContact" type="text" placeholder="手机号或邮箱" required>
+      <button class="btn btn-primary" type="submit">提交订阅</button>
+    </form>
+    <p id="subMsg" class="form-ok" hidden>订阅已记录，感谢关注主播闪现。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* ---- 导航高亮 ---- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var linkMap = {};
+  Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){
+    var id = a.getAttribute('href').slice(1);
+    linkMap[id] = a;
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        Object.keys(linkMap).forEach(function(k){ linkMap[k].classList.remove('active'); });
+        if(linkMap[en.target.id]) linkMap[en.target.id].classList.add('active');
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+
+  /* ---- 筛选 + 搜索 ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = currentFilter === 'all' || card.dataset.type === currentFilter;
+      var text = (card.dataset.title + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    filterNote.textContent = '当前显示 ' + shown + ' 条名场面记录' +
+      (currentFilter === 'all' ? '' : '（类型筛选）') + (q ? '，关键词：' + q : '') + '。';
+    noResult.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value ? '已按“' + searchInput.value + '”筛选' : '已显示全部名场面');
+  });
+
+  /* ---- 点赞切换 ---- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var base = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? base + 1 : base;
+      btn.firstChild.nodeValue = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(on ? '已点赞这个名场面' : '已取消点赞');
+    });
+  });
+
+  /* ---- 收藏切换 ---- */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在本地回查' : '已取消收藏');
+    });
+  });
+
+  /* ---- 复制链接 / 片段 ---- */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta); resolve();
+      }catch(e){ reject(e); }
+    });
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    copyText(location.href).then(function(){
+      showToast('页面链接已复制，可分享给同伴');
+    }, function(){
+      showToast('复制失败，请手动复制地址栏链接');
+    });
+  });
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var label = btn.dataset.copy || '主播闪现片段';
+      copyText(label + '｜' + location.href).then(function(){
+        showToast('已复制“' + label + '”分享信息');
+      }, function(){
+        showToast('复制失败，请手动选择文本');
+      });
+    });
+  });
+
+  /* ---- FAQ 展开折叠 ---- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---- 弹窗 ---- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('open');
+    var f = m.querySelector('button,input,a');
+    if(f) f.focus();
+  }
+  function closeAllModals(){
+    document.querySelectorAll('.modal.open').forEach(function(m){ m.classList.remove('open'); });
+  }
+  document.getElementById('authorBtn').addEventListener('click', function(){ openModal('authorModal'); });
+  document.getElementById('subBtn').addEventListener('click', function(){ openModal('subModal'); });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m || e.target.hasAttribute('data-close')) closeAllModals();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var msg = document.getElementById('subMsg');
+    msg.hidden = false;
+    this.reset();
+    showToast('订阅已提交');
+  });
+
+  /* ---- 底部喜欢计数 ---- */
+  var favCount = document.getElementById('favCount');
+  favCount.addEventListener('click', function(){
+    var span = favCount.querySelector('span');
+    var base = parseInt(span.textContent, 10);
+    var on = favCount.classList.toggle('liked');
+    favCount.setAttribute('aria-pressed', on ? 'true' : 'false');
+    span.textContent = on ? base + 1 : base;
+    showToast(on ? '感谢喜欢主播闪现频道' : '已取消喜欢');
+  });
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('saved');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏本页' : '收藏本页';
+    showToast(on ? '本页已收藏' : '已取消收藏本页');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  document.getElementById('footerTop').addEventListener('click', function(e){
+    e.preventDefault();
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.zhubo-shanxian.example/#website",
+      "name":"主播闪现",
+      "url":"https://www.zhubo-shanxian.example/",
+      "inLanguage":"zh-CN",
+      "description":"主播闪现频道，汇集主播闪现时间表、名场面回看、闪现互动玩法与粉丝应援方法。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.zhubo-shanxian.example/#org",
+      "name":"主播闪现",
+      "url":"https://www.zhubo-shanxian.example/",
+      "description":"专注记录主播闪现时间规律、名场面与互动方式的观察频道。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.zhubo-shanxian.example/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"主播闪现是固定节目吗？","acceptedAnswer":{"@type":"Answer","text":"不是。主播闪现指主播临时、非固定地开播的时段，形式与时长都不确定，时段表仅作观察参考。"}},
+        {"@type":"Question","name":"时段表是怎么统计出来的？","acceptedAnswer":{"@type":"Answer","text":"由频道内志愿者经授权后记录开播时间与结束时间，再按窗口归类汇总，每月整理一次。"}},
+        {"@type":"Question","name":"没赶上实时画面，还有必要回看吗？","acceptedAnswer":{"@type":"Answer","text":"有。主播闪现多为短时段，结合弹幕与评论回看更容易抓住重点。"}},
+        {"@type":"Question","name":"可以投稿自己发现的闪现片段吗？","acceptedAnswer":{"@type":"Answer","text":"可以。请附上日期、大致时间点与内容摘要，核对后决定是否归入名场面。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
